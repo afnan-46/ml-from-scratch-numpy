@@ -6,7 +6,7 @@
 Each one has a picture of how it works, a short explanation of why it works, and a test against scikit-learn.**
 
 [![Tests](https://github.com/afnan-46/ml-from-scratch-numpy/actions/workflows/tests.yml/badge.svg)](https://github.com/afnan-46/ml-from-scratch-numpy/actions/workflows/tests.yml)
-![Python](https://img.shields.io/badge/python-3.9%2B-2F81F7?logo=python&logoColor=white)
+![Python](https://img.shields.io/badge/python-3.10%2B-2F81F7?logo=python&logoColor=white)
 ![NumPy only](https://img.shields.io/badge/core-NumPy%20only-013243?logo=numpy&logoColor=white)
 ![License: MIT](https://img.shields.io/badge/license-MIT-2DA44E)
 [![Stars](https://img.shields.io/github/stars/afnan-46/ml-from-scratch-numpy?style=social)](https://github.com/afnan-46/ml-from-scratch-numpy/stargazers)
