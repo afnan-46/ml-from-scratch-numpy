@@ -1,0 +1,4 @@
+numpy>=1.22
+matplotlib>=3.5
+scikit-learn>=1.1   # only for datasets and the comparison tests
+pytest>=7
